@@ -102,7 +102,9 @@ def _opener_raising(exc: BaseException) -> mock.MagicMock:
     return opener
 
 
-def _patch_clock(now: datetime = _FIXED_NOW) -> mock._patch[object]:
+def _patch_clock(
+    now: datetime = _FIXED_NOW,
+) -> contextlib.AbstractContextManager[object]:
     """Patch ``client.datetime`` so clock-dependent checks are deterministic."""
     fake_dt = mock.MagicMock(wraps=datetime)
     fake_dt.now.return_value = now

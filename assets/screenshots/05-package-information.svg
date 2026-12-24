@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-label="github-activity — Package Information">
+  <title>github-activity — Package Information</title>
+  <rect x="0" y="0" width="1200" height="292" rx="12" ry="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="46" rx="12" ry="12" fill="#161B22"/>
+  <rect x="0" y="34" width="1200" height="12" fill="#161B22"/>
+  <line x1="0" y1="46" x2="1200" y2="46" stroke="#30363D" stroke-width="1"/>
+  <circle cx="24" cy="23" r="6" fill="#484F58"/>
+  <circle cx="44" cy="23" r="6" fill="#484F58"/>
+  <circle cx="64" cy="23" r="6" fill="#484F58"/>
+  <text x="600" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8B949E">github-activity — Package Information</text>
+  <text x="32" y="84" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="600" fill="#7EE787">$ python -c &quot;import importlib.metadata as md; ...&quot;</text>
+  <text x="32" y="112" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#E6EDF3">Name:            github-activity-cli</text>
+  <text x="32" y="140" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#E6EDF3">Version:         0.1.0</text>
+  <text x="32" y="168" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#E6EDF3">Requires-Python: &gt;=3.11</text>
+  <text x="32" y="196" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#E6EDF3">Console-Script:  github-activity = github_activity.cli:main</text>
+  <text x="32" y="224" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#E6EDF3">Requires-Dist:   []</text>
+  <text x="32" y="252" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#8B949E"># zero third-party runtime dependencies</text>
+</svg>

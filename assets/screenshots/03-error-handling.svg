@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-label="github-activity — Error Handling">
+  <title>github-activity — Error Handling</title>
+  <rect x="0" y="0" width="1200" height="292" rx="12" ry="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="46" rx="12" ry="12" fill="#161B22"/>
+  <rect x="0" y="34" width="1200" height="12" fill="#161B22"/>
+  <line x1="0" y1="46" x2="1200" y2="46" stroke="#30363D" stroke-width="1"/>
+  <circle cx="24" cy="23" r="6" fill="#484F58"/>
+  <circle cx="44" cy="23" r="6" fill="#484F58"/>
+  <circle cx="64" cy="23" r="6" fill="#484F58"/>
+  <text x="600" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8B949E">github-activity — Error Handling</text>
+  <text x="32" y="84" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="600" fill="#7EE787">$ github-activity invalid_username</text>
+  <text x="32" y="112" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#FF7B72">Error: Invalid GitHub username format. Use 1-39 ASCII letters, digits, or single internal hyphens.</text>
+  <text x="32" y="140" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#8B949E"># exit code: 1</text>
+  <text x="32" y="196" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="600" fill="#7EE787">$ github-activity --unknown</text>
+  <text x="32" y="224" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#FF7B72">Error: Unsupported option. Use --help for usage.</text>
+  <text x="32" y="252" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="400" fill="#8B949E"># exit code: 1</text>
+</svg>

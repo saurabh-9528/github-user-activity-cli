@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-activity-cli"
+version = "0.1.0"
+description = "A command-line application for fetching and displaying recent public GitHub user activity."
+requires-python = ">=3.11"
+authors = [
+    { name = "Saurabh Tiwari" },
+]
+dependencies = []
+
+[project.scripts]
+github-activity = "github_activity.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["github_activity"]
+namespaces = false
